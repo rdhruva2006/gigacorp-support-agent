@@ -1,0 +1,95 @@
+1. === GIGACORP CUSTOMER SUPPORT FAQ ===
+2. Last Updated: July 2026
+3.
+4. === SHIPPING POLICY ===
+5. GigaCorp ships to all 50 US states, US territories, and over 60 international destinations.
+6. Domestic Standard Shipping costs $4.99 and delivers within 3-5 business days.
+7. Domestic Express Shipping costs $9.99 and delivers within 1-2 business days.
+8. International Standard Shipping costs $14.99 and delivers within 7-14 business days.
+9. International Express Shipping costs $24.99 and delivers within 3-5 business days.
+10. Free domestic shipping is available on all orders over $75.
+11. Free international shipping is available on all orders over $150.
+12. International destinations include India, Japan, Australia, United Kingdom, Canada, Germany, France, and many more.
+13. Shipments to India typically arrive within 10-14 business days for standard and 3-5 business days for express.
+14. Shipments to Japan typically arrive within 7-10 business days for standard and 3-4 business days for express.
+15. Shipments to Australia typically arrive within 8-12 business days for standard and 3-5 business days for express.
+16. Shipments to the United Kingdom typically arrive within 7-10 business days for standard and 2-4 business days for express.
+17. All international shipments include tracking and customs documentation.
+18. Customs duties and import taxes are the responsibility of the recipient and are not included in shipping costs.
+19. Hazardous materials, lithium batteries shipped alone, and oversized items may have shipping restrictions.
+20. Orders placed before 2:00 PM EST on business days are processed the same day.
+21. Orders placed after 2:00 PM EST or on weekends are processed the next business day.
+22. Shipping confirmation emails with tracking numbers are sent once the order ships.
+23. GigaCorp partners with UPS, FedEx, and DHL for reliable delivery worldwide.
+24. PO Box delivery is available for domestic standard shipping only.
+25. Signature confirmation is required for all orders over $200.
+26.
+27. === RETURNS AND REFUNDS ===
+28. GigaCorp offers a 30-day return window from the date of delivery.
+29. Items must be returned in their original packaging and in unused condition.
+30. Refunds are processed within 5-7 business days after the returned item is received and inspected.
+31. Refunds are issued to the original payment method used during purchase.
+32. Return shipping is free for Plus and Premium tier members.
+33. Standard customers pay return shipping costs unless the item was defective or incorrectly shipped.
+34. Final sale items cannot be returned or exchanged.
+35. Personalized or custom-made products cannot be returned unless they arrive damaged or defective.
+36. Opened software, digital downloads, and gift cards are non-refundable.
+37. Exchanges are available for items of equal or lesser value within the 30-day return window.
+38. To initiate a return, log into your GigaCorp account and visit the Orders section.
+39. You may also contact customer support to initiate a return by phone, email, or chat.
+40. A Return Merchandise Authorization (RMA) number is required for all returns.
+41. Items returned without an RMA number may be refused or delayed.
+42. Defective items can be returned for a full refund or replacement at no additional cost.
+43. If a refund has not appeared after 10 business days, please contact your bank or payment provider.
+44. Partial refunds may be issued for items returned in opened or used condition at GigaCorp's discretion.
+45. Holiday purchases made between November 15 and December 31 have an extended return window until January 31.
+46. Refund amounts do not include original shipping costs unless the return is due to a GigaCorp error.
+47. Gift recipients may return items for store credit without the original receipt.
+48. Store credit never expires and can be used on any future purchase.
+49. Bulk or wholesale orders have separate return policies; contact your account manager for details.
+50.
+51. === BUSINESS HOURS AND SUPPORT CHANNELS ===
+52. GigaCorp customer support operates in the Eastern Standard Time (EST) timezone.
+53. Live chat support is available 24 hours a day, 7 days a week, including holidays.
+54. Email support is available around the clock with responses guaranteed within 24 hours.
+55. Phone support is available Monday through Friday from 8:00 AM to 8:00 PM EST.
+56. Phone support is also available on Saturdays from 9:00 AM to 5:00 PM EST.
+57. Phone support is closed on Sundays.
+58. On US federal holidays, phone support operates with reduced hours from 10:00 AM to 4:00 PM EST.
+59. Live chat and email support remain fully operational on all holidays.
+60. The GigaCorp support phone number is 1-800-GIGA-HELP (1-800-444-2435).
+61. For international callers, use +1-555-742-8900.
+62. Average phone wait time is under 5 minutes during normal business hours.
+63. Premium tier members have access to a dedicated priority phone line with no wait times.
+64. Self-service options are available 24/7 through the GigaCorp Help Center at help.gigacorp.com.
+65. The Help Center includes order tracking, FAQ articles, and troubleshooting guides.
+66. Social media support is available on Twitter/X (@GigaCorpHelp) and Facebook during business hours.
+67. For urgent after-hours issues, use live chat for the fastest response.
+68. Email support can be reached at support@gigacorp.com.
+69. All support interactions are logged and a transcript can be emailed to you upon request.
+70.
+71. === SERVICE TIERS ===
+72. GigaCorp offers three service tiers: Basic, Plus, and Premium.
+73. The Basic tier is free and available to all registered GigaCorp customers.
+74. Basic tier includes email support only with a 48-hour response time guarantee.
+75. Basic tier members pay standard shipping and return shipping costs.
+76. The Plus tier costs $9.99 per month and can be cancelled at any time.
+77. Plus tier includes chat and email support with a 12-hour response time guarantee.
+78. Plus tier members receive free return shipping on all orders.
+79. Plus tier members get early access to seasonal sales events.
+80. Plus tier members earn 2x GigaPoints on every purchase.
+81. The Premium tier costs $19.99 per month and can be cancelled at any time.
+82. Premium tier includes all support channels (phone, chat, and email) with a 1-hour response time guarantee.
+83. Premium tier members receive free express shipping on all domestic orders.
+84. Premium tier members are assigned a dedicated support agent for personalized service.
+85. Premium tier members are placed in a priority queue for all support interactions.
+86. Premium tier members receive free international standard shipping on all orders.
+87. Premium tier members earn 3x GigaPoints on every purchase.
+88. Premium tier members get exclusive access to new product launches and beta features.
+89. GigaPoints can be redeemed for discounts: 100 points equals $1 off your next purchase.
+90. Tier upgrades take effect immediately upon payment.
+91. Tier downgrades take effect at the end of the current billing cycle.
+92. All tiers include access to the GigaCorp Help Center and self-service tools.
+93. Annual billing is available for Plus ($99.99/year, save $19.89) and Premium ($199.99/year, save $39.89).
+94. A 14-day free trial is available for both Plus and Premium tiers for new subscribers.
+95. === END OF FAQ ===
